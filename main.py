@@ -1,3 +1,7 @@
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 import asyncio
 import logging
 from telegram.ext import (
@@ -51,7 +55,7 @@ def main():
     app.add_handler(CallbackQueryHandler(service_selected, pattern="^svc_"))
     app.add_handler(CallbackQueryHandler(back_to_categories, pattern="^back_cats$"))
     app.add_handler(CallbackQueryHandler(approve_recharge, pattern="^approve_"))
-    app.add_handler(CallbackQueryHandler(reject_recharge, pattern="^reject_\d+$"))
+    app.add_handler(CallbackQueryHandler(reject_recharge, pattern=r"^reject_\d+$"))
     app.add_handler(CallbackQueryHandler(complete_order, pattern="^complete_"))
     app.add_handler(CallbackQueryHandler(reject_order, pattern="^reject_order_"))
 

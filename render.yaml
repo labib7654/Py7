@@ -11,3 +11,5 @@ services:
         value: "7411444902"
       - key: BOT_NAME
         value: "متجر فولو زون"
+      - key: PYTHONPATH
+        value: /opt/render/project/src
