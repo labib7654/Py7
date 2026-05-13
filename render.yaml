@@ -1,0 +1,13 @@
+services:
+  - type: worker
+    name: telegram-shop-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: BOT_TOKEN
+        value: 7243808108:AAFxlT-1HQ6twyVewzWqgdEgXd0EK_j4o5Y
+      - key: ADMIN_ID
+        value: "7411444902"
+      - key: BOT_NAME
+        value: "متجر فولو زون"
